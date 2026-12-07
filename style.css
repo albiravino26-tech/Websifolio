@@ -17,3 +17,17 @@ nav a {
 nav a:hover {
     color: #14418e;
 }
+
+body {
+    font-family: "Times New Roman", serif;
+    margin: 20px;
+    color: #333333;
+}
+
+body.index {
+    background-color: #c1b9b1;
+}
+
+body.projects {
+    background-color: #c5d8d8;
+}
