@@ -31,3 +31,12 @@ body.index {
 body.projects {
     background-color: #c5d8d8;
 }
+
+#home-button {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 1000;
+    background-color: #c25858;
+    color: white;
+}
