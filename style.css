@@ -40,3 +40,23 @@ body.projects {
     background-color: #c25858;
     color: white;
 }
+
+body.showroom {
+    background-color: #aac4c4;
+}
+
+.showroom-gallery {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}
+
+.seaweed {
+    position: absolute;
+    width: 280px;
+    aspect-ratio: 1/1;
+    border: 6px double #573c2290;
+    border-radius: 0;
+}
